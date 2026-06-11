@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark, .dark *));
+
+@theme {
+  --color-cyan-neon: #00f2fe;
+  --color-cyan-glow: #00c6ff;
+  --color-orange-arch: #f97316;
+  --color-slate-dark: #0f172a;
+  --color-slate-metallic: #1e293b;
+  --font-sans: var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .clip-header {
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%);
+  }
+  .clip-panel {
+    clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+  }
+  .glow-cyan {
+    box-shadow: 0 0 15px rgba(0, 198, 255, 0.4), inset 0 0 10px rgba(0, 198, 255, 0.2);
+  }
+  .glow-cyan-strong {
+    box-shadow: 0 0 25px rgba(0, 198, 255, 0.6), inset 0 0 15px rgba(0, 198, 255, 0.3);
+  }
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 242, 254, 0.6);
+  }
+  .parametric-grid-dark {
+    background-image: linear-gradient(rgba(0, 198, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 198, 255, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .parametric-grid-light {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .transform-3d {
+    transform-style: preserve-3d;
+  }
+}

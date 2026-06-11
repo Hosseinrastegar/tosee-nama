@@ -1,0 +1,6 @@
+{
+  "name": "توسعه نما",
+  "description": "گروه معماری توسعه نما - طراحی و اجرای نماهای سه بعدی و پارامتریک کامپوزیت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
